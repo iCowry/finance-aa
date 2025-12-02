@@ -1,0 +1,5 @@
+{
+  "name": "QuantFlow - A-Share/Futures Analysis",
+  "description": "A professional financial analysis dashboard for A-shares and Futures. Features real-time market simulation, technical indicators, and AI-powered trend analysis using Gemini 2.5.",
+  "requestFramePermissions": []
+}
